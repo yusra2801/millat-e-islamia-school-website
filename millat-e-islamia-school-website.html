@@ -1,0 +1,941 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" id="htmlRoot">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Millat E Islamia School System — Tahlianwala, Jhelum | Playgroup to Matric</title>
+<meta name="description" content="Millat E Islamia School System, Tahlianwala, Jhelum — quality education from Playgroup to Matric. Admissions for 2027–28 start in March 2027. Call 0370-0581296.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2218%22 fill=%22%230B2340%22/><text x=%2250%22 y=%2266%22 font-size=%2252%22 text-anchor=%22middle%22 fill=%22%23C8A24A%22 font-family=%22Georgia,serif%22>M</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600;700&family=Noto+Nastaliq+Urdu:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#0B2340;
+    --navy-2:#123057;
+    --royal:#1E4D8C;
+    --gold:#C8A24A;
+    --gold-deep:#a9832f;
+    --paper:#FFFFFF;
+    --mist:#F2F5F9;
+    --ink:#16202E;
+    --ink-soft:#4B5A6B;
+    --line:#E1E7EE;
+    --radius:6px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:'Inter',sans-serif;
+    color:var(--ink);
+    background:var(--paper);
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3,.display{
+    font-family:'Lora',serif;
+    font-weight:600;
+    color:var(--navy);
+    line-height:1.22;
+    margin:0;
+  }
+  p{margin:0;}
+  a{color:inherit;text-decoration:none;}
+  img{max-width:100%;display:block;}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 24px;}
+  .btn{
+    display:inline-flex;align-items:center;gap:8px;
+    padding:13px 26px;border-radius:var(--radius);
+    font-weight:600;font-size:15px;cursor:pointer;border:1.5px solid transparent;
+    transition:transform .15s ease, background .15s ease, border-color .15s ease;
+  }
+  .btn:active{transform:scale(.98);}
+  .btn-gold{background:var(--gold);color:var(--navy);}
+  .btn-gold:hover{background:var(--gold-deep);}
+  .btn-outline{border-color:rgba(255,255,255,.55);color:#fff;}
+  .btn-outline:hover{background:rgba(255,255,255,.1);}
+  .btn-navy{background:var(--navy);color:#fff;}
+  .btn-navy:hover{background:var(--navy-2);}
+  .btn-line{border-color:var(--navy);color:var(--navy);background:transparent;}
+  .btn-line:hover{background:var(--navy);color:#fff;}
+.btn-wa{background:#25D366;color:#fff;border-color:#25D366;}
+.btn-wa:hover{background:#1ebe5b;border-color:#1ebe5b;}
+.btn-mail{background:#EA4335;color:#fff;border-color:#EA4335;}
+.btn-mail:hover{background:#d33b2c;border-color:#d33b2c;}
+  /* ---- header ---- */
+  #topbar{background:var(--navy);color:#cdd8e6;font-size:13px;}
+  #topbar .wrap{display:flex;justify-content:space-between;align-items:center;padding:7px 24px;flex-wrap:wrap;gap:6px;}
+  #topbar a{color:#cdd8e6;}
+  #topbar .tb-links{display:flex;gap:18px;align-items:center;}
+  header#site-header{
+    position:sticky;top:0;z-index:50;background:#fff;
+    border-bottom:1px solid var(--line);
+  }
+  .nav-row{display:flex;align-items:center;justify-content:space-between;padding:14px 24px;gap:20px;}
+  .brand{display:flex;align-items:center;gap:12px;}
+  .brand .mark{
+    width:46px;height:46px;border-radius:9px;background:var(--navy);
+    display:flex;align-items:center;justify-content:center;
+    font-family:'Lora',serif;color:var(--gold);font-size:22px;font-weight:700;flex-shrink:0;
+  }
+  .brand .name{font-family:'Lora',serif;font-weight:700;font-size:16px;color:var(--navy);line-height:1.15;letter-spacing:.2px;}
+  .brand .loc{font-size:12px;color:var(--ink-soft);}
+  nav#main-nav{display:flex;gap:28px;align-items:center;}
+  nav#main-nav a{font-size:14.5px;font-weight:500;color:var(--ink);position:relative;padding:4px 0;}
+  nav#main-nav a:hover{color:var(--royal);}
+  .nav-actions{display:flex;align-items:center;gap:12px;}
+  .lang-toggle{
+    border:1px solid var(--line);border-radius:999px;padding:5px 4px;display:flex;font-size:12.5px;font-weight:600;color:var(--ink-soft);cursor:pointer;user-select:none;
+  }
+  .lang-toggle span{padding:4px 10px;border-radius:999px;}
+  .lang-toggle span.active{background:var(--navy);color:#fff;}
+  .icon-btn{
+    width:38px;height:38px;border-radius:50%;display:flex;align-items:center;justify-content:center;
+    border:1px solid var(--line);color:var(--navy);
+  }
+  .icon-btn.whatsapp{border-color:#25D36633;color:#1EA952;}
+  #burger{display:none;background:none;border:none;cursor:pointer;padding:6px;}
+  #burger span{display:block;width:24px;height:2px;background:var(--navy);margin:5px 0;}
+  #mobile-panel{display:none;flex-direction:column;background:#fff;border-top:1px solid var(--line);padding:10px 24px 18px;}
+  #mobile-panel a{padding:11px 0;border-bottom:1px solid var(--line);font-weight:500;}
+
+  /* ---- hero ---- */
+  #hero{
+    position:relative;background:linear-gradient(120deg,var(--navy) 45%, var(--navy-2) 100%);
+    color:#fff;overflow:hidden;
+  }
+  #hero::after{
+    content:"";position:absolute;right:-120px;top:-160px;width:520px;height:520px;
+    border-radius:50%;border:60px solid rgba(200,162,74,.09);
+  }
+  .hero-grid{
+    display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center;
+    padding:76px 24px 68px;position:relative;z-index:2;
+  }
+  .eyebrow-loc{display:flex;gap:10px;align-items:center;color:var(--gold);font-size:13.5px;font-weight:600;margin-bottom:22px;}
+  .eyebrow-loc .dot{width:6px;height:6px;background:var(--gold);border-radius:50%;}
+  #hero h1{color:#fff;font-size:44px;max-width:600px;}
+  #hero .sub{color:#c7d3e2;font-size:16.5px;max-width:520px;margin-top:20px;}
+  .hero-btns{display:flex;gap:14px;margin-top:34px;flex-wrap:wrap;}
+  .hero-photo{
+    border-radius:10px;overflow:hidden;position:relative;aspect-ratio:4/3;
+    background:linear-gradient(160deg,#274a72,#0B2340);border:1px solid rgba(255,255,255,.12);
+  }
+  .hero-photo img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0;}
+  .hero-photo .caption{
+    position:absolute;bottom:0;left:0;right:0;padding:18px 20px;z-index:2;
+    background:linear-gradient(0deg,rgba(0,0,0,.6),transparent);color:#fff;font-size:13px;
+  }
+  .hero-photo .placeholder-icon{
+    position:absolute;inset:0;display:flex;align-items:center;justify-content:center;
+    color:rgba(255,255,255,.35);font-size:13px;text-align:center;padding:20px;flex-direction:column;gap:10px;
+  }
+  .photo-credit{font-size:10.5px;color:var(--ink-soft);opacity:.7;margin-top:6px;}
+  .stock-note{font-size:12.5px;color:var(--ink-soft);margin-top:14px;background:var(--mist);border-left:3px solid var(--gold);padding:10px 16px;border-radius:0 6px 6px 0;}
+
+  /* ---- quick info strip ---- */
+  #quickinfo{background:var(--mist);border-bottom:1px solid var(--line);}
+  #quickinfo .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;padding:20px 24px;gap:14px 30px;}
+  .qi-item{display:flex;align-items:center;gap:10px;font-size:14px;color:var(--navy);font-weight:600;}
+  .qi-item svg{flex-shrink:0;}
+
+  section{padding:80px 0;}
+  section.alt{background:var(--mist);}
+  .section-head{max-width:640px;margin-bottom:44px;}
+  .section-head .kicker{color:var(--gold-deep);font-weight:600;font-size:13.5px;margin-bottom:10px;display:block;}
+  .section-head h2{font-size:32px;}
+  .section-head .lede{color:var(--ink-soft);margin-top:14px;font-size:16px;}
+
+  /* welcome */
+  #welcome .welcome-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px;align-items:flex-start;}
+  #welcome .stat-col{display:flex;flex-direction:column;gap:22px;border-left:2px solid var(--gold);padding-left:24px;}
+  #welcome .stat-col .pt{font-weight:600;color:var(--navy);font-size:15px;}
+  #welcome p.body{font-size:16px;color:var(--ink-soft);margin-bottom:16px;}
+
+  /* why choose */
+  .why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);}
+  .why-cell{background:#fff;padding:32px 26px;}
+  .why-cell .num{font-family:'Lora',serif;font-size:13px;color:var(--gold-deep);font-weight:600;margin-bottom:14px;}
+  .why-cell h3{font-size:17px;margin-bottom:8px;}
+  .why-cell p{font-size:14px;color:var(--ink-soft);}
+
+  /* academics */
+  .levels{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;}
+  .level-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px 22px;border-top:3px solid var(--gold);}
+  .level-card .stage{font-size:12.5px;font-weight:700;color:var(--gold-deep);letter-spacing:.3px;}
+  .level-card h3{font-size:19px;margin:8px 0 12px;}
+  .level-card ul{margin:0;padding-left:18px;color:var(--ink-soft);font-size:13.8px;line-height:1.8;}
+
+  /* principal */
+  #principal{background:var(--navy);color:#fff;}
+  .principal-grid{display:grid;grid-template-columns:220px 1fr;gap:44px;align-items:center;}
+  .principal-photo{width:220px;height:220px;border-radius:50%;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);display:flex;align-items:center;justify-content:center;color:rgba(255,255,255,.4);font-size:13px;text-align:center;}
+  #principal blockquote{font-family:'Lora',serif;font-size:22px;font-style:italic;color:#e7edf5;line-height:1.55;margin:0 0 18px;}
+  #principal .who{color:var(--gold);font-weight:600;}
+  #principal .role{color:#9fb1c6;font-size:14px;}
+.principal-photo{overflow:hidden;}
+.principal-photo img{width:100%;height:100%;object-fit:cover;}
+  /* admissions */
+  .steps{display:flex;gap:0;margin-bottom:56px;overflow-x:auto;padding-bottom:6px;}
+  .step{flex:1;min-width:150px;padding:0 18px 0 0;position:relative;}
+  .step .circle{width:36px;height:36px;border-radius:50%;background:var(--navy);color:#fff;font-family:'Lora',serif;font-weight:700;display:flex;align-items:center;justify-content:center;margin-bottom:14px;font-size:15px;}
+  .step h4{font-size:14.5px;margin-bottom:6px;color:var(--navy);}
+  .step p{font-size:12.8px;color:var(--ink-soft);}
+  .admit-grid{display:grid;grid-template-columns:1fr 1.15fr;gap:56px;}
+  .docs-list{list-style:none;margin:20px 0 0;padding:0;display:flex;flex-direction:column;gap:12px;}
+  .docs-list li{display:flex;gap:10px;font-size:14.5px;color:var(--ink-soft);align-items:flex-start;}
+  .docs-list li svg{flex-shrink:0;margin-top:3px;color:var(--gold-deep);}
+  .note-box{background:var(--mist);border-left:3px solid var(--gold);padding:14px 18px;font-size:13.3px;color:var(--ink-soft);margin-top:22px;border-radius:0 6px 6px 0;}
+
+  form.card-form{background:#fff;border:1px solid var(--line);border-radius:8px;padding:32px;}
+  .form-row{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:16px;}
+  .form-row.single{grid-template-columns:1fr;}
+  .field label{display:block;font-size:12.8px;font-weight:600;color:var(--navy);margin-bottom:6px;}
+  .field input, .field select, .field textarea{
+    width:100%;padding:11px 12px;border:1px solid var(--line);border-radius:5px;font-family:inherit;font-size:14px;color:var(--ink);background:#fbfcfe;
+  }
+  .field input:focus, .field select:focus, .field textarea:focus{outline:2px solid var(--royal);outline-offset:1px;border-color:var(--royal);}
+  .form-divider{font-size:12.5px;font-weight:700;color:var(--gold-deep);letter-spacing:.3px;text-transform:uppercase;margin:22px 0 14px;padding-top:14px;border-top:1px dashed var(--line);}
+  .consent{display:flex;gap:10px;align-items:flex-start;font-size:13px;color:var(--ink-soft);margin:18px 0;}
+  .consent input{margin-top:3px;}
+  #admitMsg{margin-top:14px;font-size:13.5px;padding:12px 14px;border-radius:6px;display:none;}
+  #admitMsg.show{display:block;}
+  #admitMsg.ok{background:#eaf7ee;color:#1b7a3a;border:1px solid #bfe6cb;}
+
+  /* facilities */
+  .facility-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;}
+  .facility-card{border:1px solid var(--line);border-radius:8px;overflow:hidden;background:#fff;}
+  .facility-img{aspect-ratio:16/10;background:linear-gradient(135deg,var(--mist),#e4e9f0);display:flex;align-items:center;justify-content:center;color:#9aa9ba;font-size:12px;overflow:hidden;}
+  .facility-img img{width:100%;height:100%;object-fit:cover;}
+  .facility-body{padding:18px 20px;}
+  .facility-body h3{font-size:16px;margin-bottom:6px;}
+  .facility-body p{font-size:13.5px;color:var(--ink-soft);}
+
+  /* student life */
+  .pill-row{display:flex;flex-wrap:wrap;gap:10px;}
+  .pill{border:1px solid var(--line);padding:9px 18px;border-radius:999px;font-size:13.5px;font-weight:500;color:var(--navy);background:#fff;}
+
+  /* notices */
+  .notice-list{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:#fff;}
+  .notice-row{display:flex;align-items:center;gap:18px;padding:18px 22px;border-bottom:1px solid var(--line);}
+  .notice-row:last-child{border-bottom:none;}
+  .notice-date{width:64px;flex-shrink:0;text-align:center;}
+  .notice-date .d{font-family:'Lora',serif;font-size:20px;font-weight:700;color:var(--navy);}
+  .notice-date .m{font-size:11px;color:var(--ink-soft);text-transform:uppercase;letter-spacing:.4px;}
+  .notice-tag{display:inline-block;font-size:11px;font-weight:700;color:var(--gold-deep);background:#faf3e4;padding:3px 9px;border-radius:4px;margin-bottom:5px;}
+  .notice-row h4{font-size:15px;margin-bottom:2px;}
+  .notice-row .dl{margin-left:auto;flex-shrink:0;color:var(--royal);font-size:13px;font-weight:600;white-space:nowrap;}
+
+  /* gallery */
+  .gal-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;}
+  .gal-cell{aspect-ratio:1;border-radius:6px;background:linear-gradient(135deg,var(--navy-2),var(--navy));display:flex;align-items:flex-end;justify-content:center;color:rgba(255,255,255,.9);font-size:11.5px;text-align:center;overflow:hidden;position:relative;}
+  .gal-cell:nth-child(3n+1){background:linear-gradient(135deg,#274a72,#123057);}
+  .gal-cell:nth-child(3n+2){background:linear-gradient(135deg,var(--gold-deep),#8a6a22);}
+  .gal-cell img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;}
+  .gal-cell span{position:relative;z-index:2;padding:8px 6px 6px;width:100%;background:linear-gradient(0deg,rgba(0,0,0,.65),transparent);}
+  .gal-cell.empty{color:rgba(255,255,255,.35);align-items:center;}
+.gal-cell:not(.empty){cursor:zoom-in;}
+#lightbox{position:fixed;inset:0;background:rgba(0,0,0,.88);display:none;align-items:center;justify-content:center;z-index:100;padding:20px;}
+#lightbox.open{display:flex;}
+#lightbox img{max-width:100%;max-height:90vh;border-radius:6px;box-shadow:0 10px 40px rgba(0,0,0,.5);}
+#lightbox button{position:absolute;background:rgba(255,255,255,.15);color:#fff;border:0;width:44px;height:44px;border-radius:50%;font-size:24px;cursor:pointer;}
+#lightbox button:hover{background:rgba(255,255,255,.3);}
+#lb-close{top:20px;right:20px;}
+#lb-prev{left:20px;top:50%;transform:translateY(-50%);}
+#lb-next{right:20px;top:50%;transform:translateY(-50%);}
+  /* cta */
+  #cta{background:var(--navy);color:#fff;text-align:left;position:relative;overflow:hidden;}
+  #cta::before{content:"";position:absolute;left:-100px;bottom:-140px;width:420px;height:420px;border-radius:50%;background:rgba(200,162,74,.08);}
+  .cta-inner{position:relative;z-index:2;display:flex;justify-content:space-between;align-items:center;gap:30px;flex-wrap:wrap;}
+  #cta h2{color:#fff;font-size:30px;max-width:480px;}
+  #cta p{color:#c7d3e2;margin-top:10px;max-width:460px;}
+  .cta-btns{display:flex;gap:14px;flex-shrink:0;flex-wrap:wrap;}
+
+  /* contact */
+  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;}
+  .contact-info-list{display:flex;flex-direction:column;gap:22px;margin-top:26px;}
+  .ci-item{display:flex;gap:14px;align-items:flex-start;}
+  .ci-item .ic{width:42px;height:42px;border-radius:8px;background:var(--mist);color:var(--navy);display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+  .ci-item .t{font-size:13px;color:var(--ink-soft);}
+  .ci-item .v{font-weight:600;color:var(--navy);font-size:14.5px;}
+  .map-box{margin-top:26px;aspect-ratio:16/9;border-radius:8px;background:var(--mist);border:1px dashed var(--line);display:flex;align-items:center;justify-content:center;color:var(--ink-soft);font-size:13px;text-align:center;padding:20px;}
+.map-box{padding:0;overflow:hidden;}
+.map-box iframe{width:100%;height:100%;border:0;}
+  /* footer */
+  footer{background:#081729;color:#9fb1c6;padding:60px 0 26px;}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:40px;margin-bottom:44px;}
+  .foot-grid h5{color:#fff;font-family:'Lora',serif;font-size:15px;margin-bottom:16px;}
+  .foot-grid ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px;font-size:13.8px;}
+  .foot-grid ul a:hover{color:#fff;}
+  .foot-brand .name{color:#fff;font-family:'Lora',serif;font-weight:700;font-size:17px;}
+  .foot-brand p{font-size:13.5px;margin-top:10px;color:#8195ab;max-width:280px;}
+  .foot-social{display:flex;gap:10px;margin-top:16px;}
+  .foot-social a{width:36px;height:36px;border-radius:50%;border:1px solid #23405f;display:flex;align-items:center;justify-content:center;}
+  .foot-bottom{border-top:1px solid #142a45;padding-top:22px;font-size:12.5px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;}
+
+  /* floating buttons */
+  #floaters{position:fixed;right:20px;bottom:20px;display:flex;flex-direction:column;gap:12px;z-index:60;}
+  .float-btn{width:54px;height:54px;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 18px rgba(0,0,0,.22);color:#fff;}
+  .float-btn.wa{background:#25D366;}
+  .float-btn.insta{background:linear-gradient(45deg,#f09433,#dc2743,#bc1888);}
+  .float-btn.fb{background:#1877F2;}
+  #floaters-left{position:fixed;left:20px;bottom:20px;z-index:60;}
+.float-btn.mail{background:var(--navy);}
+  .float-btn.call{background:var(--navy);}
+
+  [data-ur]{font-family:'Noto Nastaliq Urdu','Lora',serif;}
+  html[dir="rtl"] body{font-family:'Noto Nastaliq Urdu',sans-serif;}
+  html[dir="rtl"] .wrap, html[dir="rtl"] .hero-grid, html[dir="rtl"] nav#main-nav{direction:rtl;}
+  html[dir="rtl"] #welcome .stat-col{border-left:none;border-right:2px solid var(--gold);padding-left:0;padding-right:24px;}
+  html[dir="rtl"] .docs-list li svg{transform:scaleX(-1);}
+
+  @media (max-width:980px){
+    .why-grid{grid-template-columns:repeat(2,1fr);}
+    .levels{grid-template-columns:repeat(2,1fr);}
+    .facility-grid{grid-template-columns:repeat(2,1fr);}
+    .gal-grid{grid-template-columns:repeat(3,1fr);}
+    .hero-grid{grid-template-columns:1fr;padding-top:50px;}
+    .hero-photo{order:-1;max-width:340px;aspect-ratio:4/3;}
+    .welcome-grid,.principal-grid,.admit-grid,.contact-grid{grid-template-columns:1fr;gap:34px;}
+    .principal-photo{margin:0 auto;}
+    .foot-grid{grid-template-columns:1fr 1fr;}
+    nav#main-nav{display:none;}
+    #burger{display:block;}
+    .form-row{grid-template-columns:1fr;}
+  }
+  @media (max-width:640px){
+    #hero h1{font-size:32px;}
+    .why-grid, .gal-grid{grid-template-columns:repeat(2,1fr);}
+    .facility-grid{grid-template-columns:1fr;}
+    .steps{flex-direction:column;gap:22px;}
+    .cta-inner{flex-direction:column;align-items:flex-start;}
+    .foot-grid{grid-template-columns:1fr;}
+    section{padding:56px 0;}
+    #topbar .wrap{justify-content:center;text-align:center;}
+  }
+  .brand .mark-img{width:76px;height:76px;border-radius:10px;object-fit:contain;flex-shrink:0;}
+  @media (max-width:640px){
+  #topbar .wrap > span{display:none;}
+  #topbar .wrap{padding:6px 16px;}
+  .nav-row{padding:10px 14px;gap:10px;}
+  .brand{min-width:0;gap:8px;}
+  .brand .mark-img{width:44px;height:44px;}
+  .brand .name{font-size:13px;}
+  .brand .loc{display:none;}
+  .nav-actions{gap:8px;flex-shrink:0;}
+  .icon-btn.whatsapp{display:none;}
+  .lang-toggle span{padding:4px 8px;}
+}
+  html,body{overflow-x:hidden;}
+body.paged main > section{display:none;}
+body.paged main > section.active{display:block;}
+@media (max-width:640px){
+  #topbar{font-size:12px;}
+  #topbar .wrap{padding:6px 14px;gap:2px;}
+  .nav-row{padding:8px 14px;gap:8px;flex-wrap:nowrap;}
+  .brand{gap:8px;min-width:0;flex:1;}
+  .brand .mark-img{width:46px;height:46px;border-radius:8px;}
+  .brand .name{font-size:12.5px;line-height:1.2;}
+  .brand .loc{display:none;}
+  .nav-actions{gap:6px;flex-shrink:0;}
+  .lang-toggle{font-size:11.5px;padding:3px;}
+  .lang-toggle span{padding:3px 8px;}
+  .icon-btn{width:34px;height:34px;}
+  .hero-grid{padding:28px 16px 40px;gap:26px;}
+  .hero-photo{max-width:100%;}
+  #floaters{right:12px;bottom:12px;gap:10px;}
+  .float-btn{width:46px;height:46px;}
+}
+</style>
+</head>
+<body>
+
+<div id="topbar">
+  <div class="wrap">
+    <span data-en="Tahlianwala, Jhelum, Punjab, Pakistan" data-ur="تحصیلانوالہ، جہلم، پنجاب، پاکستان">Tahlianwala, Jhelum, Punjab, Pakistan</span>
+    <div class="tb-links">
+      <a href="tel:03700581296">📞 0370-0581296</a>
+      <a href="#admissions" data-en="Admissions 2027–28" data-ur="داخلے 2027–28">Admissions 2027–28</a>
+    </div>
+  </div>
+</div>
+
+<header id="site-header">
+  <div class="nav-row wrap">
+    <a href="#top" class="brand">
+      <img src="logo.png" alt="Millat E Islamia School Logo" class="mark-img">
+      <div>
+        <div class="name" data-en="MILLAT E ISLAMIA SCHOOL SYSTEM" data-ur="ملت اسلامیہ سکول سسٹم">MILLAT E ISLAMIA SCHOOL SYSTEM</div>
+        <div class="loc" data-en="Tahlianwala, Jhelum · Playgroup–Matric" data-ur="تحصیلانوالہ، جہلم · پلے گروپ تا میٹرک">Tahlianwala, Jhelum · Playgroup–Matric</div>
+      </div>
+    </a>
+    <nav id="main-nav">
+      <a href="#about" data-en="About" data-ur="تعارف">About</a>
+      <a href="#academics" data-en="Academics" data-ur="تعلیم">Academics</a>
+      <a href="#admissions" data-en="Admissions" data-ur="داخلہ">Admissions</a>
+      <a href="#facilities" data-en="Facilities" data-ur="سہولیات">Facilities</a>
+      <a href="#news" data-en="News &amp; Events" data-ur="خبریں">News &amp; Events</a>
+      <a href="#gallery" data-en="Gallery" data-ur="گیلری">Gallery</a>
+      <a href="#contact" data-en="Contact" data-ur="رابطہ">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <div class="lang-toggle" id="langToggle" role="group" aria-label="Language">
+        <span class="active" data-lang="en">EN</span><span data-lang="ur">اردو</span>
+      </div>
+      <a class="icon-btn whatsapp" href="https://wa.me/923700581296?text=Assalam-o-Alaikum%2C%20I%20would%20like%20to%20get%20information%20about%20admission%20at%20Millat%20E%20Islamia%20School%20System." target="_blank" rel="noopener" aria-label="WhatsApp">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.2-1.7-.9-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-1 1.1-.2.2-.3.2-.6.1-.3-.2-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.1.2-.3.3-.4.1-.2 0-.4 0-.5C10 9 9.4 7.6 9.1 7c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3 4.8 4.3.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.5-.1 1.7-.7 1.9-1.3.2-.7.2-1.2.2-1.3-.1-.1-.3-.2-.6-.3z"/><path d="M12 2C6.5 2 2 6.5 2 12c0 1.9.5 3.7 1.5 5.3L2 22l4.8-1.5C8.3 21.5 10.1 22 12 22c5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18c-1.7 0-3.4-.5-4.8-1.3l-.3-.2-3.1 1 1-3-.2-.3C3.5 15 3 13.5 3 12c0-5 4-9 9-9s9 4 9 9-4 9-9 9z"/></svg>
+      </a>
+      <button id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+  <div id="mobile-panel">
+    <a href="#about">About</a><a href="#academics">Academics</a><a href="#admissions">Admissions</a>
+    <a href="#facilities">Facilities</a><a href="#news">News &amp; Events</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section id="hero" style="padding:0;">
+    <div class="hero-grid wrap">
+      <div>
+        <div class="eyebrow-loc"><span class="dot"></span><span data-en="TAHLIANWALA, JHELUM · PLAYGROUP TO MATRIC" data-ur="تحصیلانوالہ، جہلم · پلے گروپ تا میٹرک">TAHLIANWALA, JHELUM · PLAYGROUP TO MATRIC</span></div>
+        <h1 data-en="Building bright minds. Strong character. A better future." data-ur="روشن ذہن، مضبوط کردار، بہتر مستقبل۔">Building bright minds. Strong character. A better future.</h1>
+        <p class="sub" data-en="Millat E Islamia School System provides a supportive learning environment from Playgroup to Matric, helping students develop academically, socially and personally." data-ur="ملت اسلامیہ سکول سسٹم پلے گروپ سے میٹرک تک ایک معاون تعلیمی ماحول فراہم کرتا ہے، جو طلبہ کی علمی، سماجی اور ذاتی نشوونما میں مددگار ہے۔">Millat E Islamia School System provides a supportive learning environment from Playgroup to Matric, helping students develop academically, socially and personally.</p>
+        <div class="hero-btns">
+          <a href="#admissions" class="btn btn-gold" data-en="Apply for Admission" data-ur="داخلے کے لیے درخواست دیں">Apply for Admission</a>
+          <a href="#about" class="btn btn-outline" data-en="Explore Our School" data-ur="ہمارا سکول دیکھیں">Explore Our School</a>
+        </div>
+      </div>
+      <div class="hero-photo">
+       <img src="hero.jpg" alt="Millat E Islamia School System building">
+        
+      </div>
+    </div>
+  </section>
+
+  <!-- QUICK INFO -->
+  <section id="quickinfo" style="padding:0;">
+    <div class="wrap">
+      <div class="qi-item"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5M2 12l10 5 10-5"/></svg><span data-en="Playgroup to Matric" data-ur="پلے گروپ تا میٹرک">Playgroup to Matric</span></div>
+      <div class="qi-item"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l2.4 7.2H22l-6.2 4.5L18 21l-6-4.4L6 21l2.2-7.3L2 9.2h7.6z"/></svg><span data-en="Quality Education" data-ur="معیاری تعلیم">Quality Education</span></div>
+      <div class="qi-item"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg><span data-en="Student Development" data-ur="طلبہ کی نشوونما">Student Development</span></div>
+      <div class="qi-item"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg><span data-en="Co-Curricular Activities" data-ur="ہم نصابی سرگرمیاں">Co-Curricular Activities</span></div>
+      <div class="qi-item"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg><span data-en="Parent Communication" data-ur="والدین سے رابطہ">Parent Communication</span></div>
+    </div>
+  </section>
+
+  <!-- WELCOME / ABOUT -->
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker" data-en="ABOUT THE SCHOOL" data-ur="سکول کا تعارف">ABOUT THE SCHOOL</span>
+        <h2 data-en="Welcome to Millat E Islamia School System" data-ur="ملت اسلامیہ سکول سسٹم میں خوش آمدید">Welcome to Millat E Islamia School System</h2>
+      </div>
+      <div class="welcome-grid">
+        <div>
+          <p class="body" data-en="Millat E Islamia School System is committed to providing children with a balanced educational experience that combines strong academic foundations with character development, confidence, discipline and practical learning." data-ur="ملت اسلامیہ سکول سسٹم بچوں کو ایک متوازن تعلیمی تجربہ فراہم کرنے کے لیے کوشاں ہے جو مضبوط علمی بنیادوں کو کردار سازی، اعتماد، نظم و ضبط اور عملی تعلیم کے ساتھ جوڑتا ہے۔">Millat E Islamia School System is committed to providing children with a balanced educational experience that combines strong academic foundations with character development, confidence, discipline and practical learning.</p>
+          <p class="body" data-en="The school serves students from early years through secondary education, guiding them step by step from Playgroup through to their Matriculation examinations, in a setting where every child feels known and supported." data-ur="سکول ابتدائی سالوں سے ثانوی تعلیم تک طلبہ کی خدمت کرتا ہے، اور پلے گروپ سے میٹرک کے امتحانات تک قدم بہ قدم رہنمائی فراہم کرتا ہے۔">The school serves students from early years through secondary education, guiding them step by step from Playgroup through to their Matriculation examinations, in a setting where every child feels known and supported.</p>
+          <a href="#academics" class="btn btn-line" style="margin-top:8px;" data-en="Learn More About Us" data-ur="مزید معلومات حاصل کریں">Learn More About Us</a>
+        </div>
+        <div class="stat-col">
+          <div>
+            <div class="pt" data-en="Our Vision" data-ur="ہمارا وژن">Our Vision</div>
+            <p style="color:var(--ink-soft);font-size:14.5px;margin-top:6px;" data-en="To nurture knowledgeable, confident, disciplined and responsible young people who are prepared for further education and meaningful participation in society." data-ur="علم، اعتماد، نظم و ضبط اور ذمہ داری کے حامل نوجوانوں کی پرورش کرنا جو اعلیٰ تعلیم اور معاشرے میں بامعنی کردار کے لیے تیار ہوں۔">To nurture knowledgeable, confident, disciplined and responsible young people who are prepared for further education and meaningful participation in society.</p>
+          </div>
+          <div>
+            <div class="pt" data-en="Our Mission" data-ur="ہمارا مشن">Our Mission</div>
+            <p style="color:var(--ink-soft);font-size:14.5px;margin-top:6px;" data-en="To provide quality education in a safe, respectful and supportive environment while developing academic competence, character, communication skills, creativity and responsible citizenship." data-ur="ایک محفوظ، باوقار اور معاون ماحول میں معیاری تعلیم فراہم کرنا، جبکہ علمی صلاحیت، کردار، ابلاغی مہارت، تخلیقی صلاحیت اور ذمہ دار شہریت کو فروغ دینا۔">To provide quality education in a safe, respectful and supportive environment while developing academic competence, character, communication skills, creativity and responsible citizenship.</p>
+          </div>
+          <div>
+            <div class="pt" data-en="Core Values" data-ur="بنیادی اقدار">Core Values</div>
+            <p style="color:var(--ink-soft);font-size:14.5px;margin-top:6px;">Integrity · Respect · Discipline · Responsibility · Kindness · Hard Work · Curiosity · Teamwork · Patriotism · Lifelong Learning</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY CHOOSE US -->
+   
+  <section id="why" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker" data-en="WHY PARENTS CHOOSE US" data-ur="والدین کیوں ہمیں منتخب کرتے ہیں">WHY PARENTS CHOOSE US</span>
+        <h2 data-en="Why Parents Choose Millat E Islamia" data-ur="والدین ملت اسلامیہ کو کیوں چنتے ہیں">Why Parents Choose Millat E Islamia</h2>
+      </div>
+      <div class="why-grid">
+        <div class="why-cell"><div class="num">01</div><h3>Strong Academic Foundation</h3><p>A structured curriculum built for steady progress from early years through Matric.</p></div>
+        <div class="why-cell"><div class="num">02</div><h3>Character &amp; Discipline</h3><p>Consistent routines and values that shape responsible, respectful young people.</p></div>
+        <div class="why-cell"><div class="num">03</div><h3>Student-Centred Learning</h3><p>Teaching that responds to how each child actually learns and grows.</p></div>
+        <div class="why-cell"><div class="num">04</div><h3>Confidence &amp; Communication</h3><p>Opportunities to speak, present and participate build real self-assurance.</p></div>
+        <div class="why-cell"><div class="num">05</div><h3>Digital Awareness</h3><p>Age-appropriate exposure to computer and digital learning skills.</p></div>
+        <div class="why-cell"><div class="num">06</div><h3>Co-Curricular Opportunities</h3><p>Sports, arts and activities that develop the whole child, not just exam results.</p></div>
+        <div class="why-cell"><div class="num">07</div><h3>Parent–School Communication</h3><p>Regular updates so parents stay informed partners in their child's progress.</p></div>
+        <div class="why-cell"><div class="num">08</div><h3>Supportive Environment</h3><p>A campus where students feel safe, respected and encouraged to try.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ACADEMICS -->
+  <section id="academics">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker" data-en="ACADEMIC STRUCTURE" data-ur="تعلیمی ڈھانچہ">ACADEMIC STRUCTURE</span>
+        <h2 data-en="A Clear Path from Playgroup to Matric" data-ur="پلے گروپ سے میٹرک تک واضح راستہ">A Clear Path from Playgroup to Matric</h2>
+        <p class="lede">Each stage builds on the last, with learning goals suited to the child's age and development.</p>
+      </div>
+      <div class="levels">
+        <div class="level-card">
+          <div class="stage" data-en="EARLY YEARS" data-ur="ابتدائی سال">EARLY YEARS</div>
+          <h3>Playgroup, Nursery, Prep</h3>
+          <ul>
+            <li>Foundational language &amp; numeracy</li>
+            <li>Play-based, sensory learning</li>
+            <li>Social &amp; motor skill development</li>
+            <li>Story-time and creative activities</li>
+            <li>Simple STEM activities (building blocks, shapes, counting games)</li>
+          </ul>
+        </div>
+        <div class="level-card">
+          <div class="stage" data-en="PRIMARY YEARS" data-ur="پرائمری سال">PRIMARY YEARS</div>
+          <h3>Grades 1–5</h3>
+          <ul>
+            <li>English, Urdu &amp; Mathematics core</li>
+            <li>General Science &amp; Islamiyat</li>
+            <li>Handwriting &amp; comprehension focus</li>
+            <li>Class assessments &amp; activities</li>
+            <li>STEM activities (hands-on science, models &amp; puzzles)</li>
+          </ul>
+        </div>
+        <div class="level-card">
+          <div class="stage" data-en="MIDDLE YEARS" data-ur="مڈل سال">MIDDLE YEARS</div>
+          <h3>Grades 6–8</h3>
+          <ul>
+            <li>Expanded science &amp; computer studies</li>
+            <li>Pakistan Studies &amp; Social Studies</li>
+            <li>Critical thinking &amp; study skills</li>
+            <li>Co-curricular participation</li>
+            <li>STEM activities (science projects, computer &amp; maths challenges)</li>
+          </ul>
+        </div>
+        <div class="level-card">
+          <div class="stage" data-en="SECONDARY YEARS" data-ur="ثانوی سال">SECONDARY YEARS</div>
+          <h3>Grades 9–10 / Matric</h3>
+          <ul>
+            <li>Board-aligned subject preparation</li>
+            <li>Exam-focused assessment practice</li>
+            <li>Career &amp; further-study guidance</li>
+           <li>Science group: Physics, Chemistry, and Computer Science</li>
+<li>Arts group available as a separate section</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRINCIPAL -->
+  <section id="principal" class="alt" style="background:var(--navy);">
+    <div class="wrap principal-grid">
+      <div class="principal-photo"><img src="images/principal.jpg" alt="Abdul Hanan, Principal"></div>
+      <div>
+        <span class="kicker" style="color:var(--gold);" data-en="MESSAGE FROM SCHOOL LEADERSHIP" data-ur="سکول کی قیادت کا پیغام">MESSAGE FROM SCHOOL LEADERSHIP</span>
+        <blockquote style="margin-top:14px;" data-en="“Every child has the potential to learn, grow and contribute positively to society. Our responsibility is to provide an environment where students feel respected, challenged and supported. At Millat E Islamia School System, we strive to develop not only successful students, but responsible and confident individuals.”" data-ur="ہر بچے میں سیکھنے، بڑھنے اور معاشرے میں مثبت کردار ادا کرنے کی صلاحیت موجود ہے۔ ہماری ذمہ داری ایک ایسا ماحول فراہم کرنا ہے جہاں طلبہ خود کو قابلِ احترام، حوصلہ افزائی یافتہ اور معاون محسوس کریں۔">"Every child has the potential to learn, grow and contribute positively to society. Our responsibility is to provide an environment where students feel respected, challenged and supported. At Millat E Islamia School System, we strive to develop not only successful students, but responsible and confident individuals."</blockquote>
+        <div class="who">Abdul Hanan</div>
+        <div class="role" data-en="Principal / Head of School" data-ur="پرنسپل">Principal / Head of School</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ADMISSIONS -->
+  <section id="admissions">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker" data-en="ADMISSIONS FROM MARCH 2027 · PLAYGROUP TO MATRIC" data-ur="داخلے مارچ 2027 سے · پلے گروپ تا میٹرک">ADMISSIONS FROM MARCH 2027 · PLAYGROUP TO MATRIC</span>
+        <h2 data-en="Begin Your Child's Educational Journey" data-ur="اپنے بچے کے تعلیمی سفر کا آغاز کریں">Begin Your Child's Educational Journey</h2>
+      </div>
+
+      <div class="steps">
+        <div class="step"><div class="circle">1</div><h4>Submit Admission Inquiry</h4><p>Fill out the form below or contact the school office.</p></div>
+        <div class="step"><div class="circle">2</div><h4>Complete Registration Form</h4><p>Collect and complete the official registration form.</p></div>
+        <div class="step"><div class="circle">3</div><h4>Submit Required Documents</h4><p>Provide the documents listed below.</p></div>
+        <div class="step"><div class="circle">4</div><h4>Assessment / Interaction</h4><p>Where applicable, based on the class applied for.</p></div>
+        <div class="step"><div class="circle">5</div><h4>Admission Decision</h4><p>The school office will confirm the outcome.</p></div>
+        <div class="step"><div class="circle">6</div><h4>Complete Enrollment</h4><p>Finalise fees and paperwork to join the school.</p></div>
+      </div>
+
+      <div class="admit-grid">
+        <div>
+          <h3 style="font-size:20px;margin-bottom:6px;" data-en="Typical Required Documents" data-ur="عام طور پر درکار دستاویزات">Typical Required Documents</h3>
+          <p style="color:var(--ink-soft);font-size:13.5px;">Exact requirements may vary by class — confirm with the school office.</p>
+          <ul class="docs-list">
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>Child's Birth Certificate / B-Form</li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>Recent passport-size photographs</li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>Parent / Guardian CNIC</li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>Previous school report card, where applicable</li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>School Leaving Certificate, where applicable</li>
+          </ul>
+         
+        </div>
+
+        <form class="card-form" id="admitForm">
+          <h3 style="font-size:18px;margin-bottom:4px;" data-en="Admission Inquiry Form" data-ur="داخلہ استفسار فارم">Admission Inquiry Form</h3>
+          <p style="font-size:13px;color:var(--ink-soft);margin-bottom:6px;">We'll get back to you via WhatsApp or phone.</p>
+
+          <div class="form-divider">Student Information</div>
+          <div class="form-row">
+            <div class="field"><label>Student Full Name</label><input type="text" name="studentName" required></div>
+            <div class="field"><label>Date of Birth</label><input type="date" name="dob"></div>
+          </div>
+          <div class="form-row">
+            <div class="field"><label>Class Applying For</label>
+              <select name="classFor">
+                <option>Playgroup</option><option>Nursery</option><option>Prep</option>
+                <option>Grade 1</option><option>Grade 2</option><option>Grade 3</option><option>Grade 4</option><option>Grade 5</option>
+                <option>Grade 6</option><option>Grade 7</option><option>Grade 8</option><option>Grade 9</option><option>Grade 10 / Matric</option>
+              </select>
+            </div>
+            <div class="field"><label>Previous School (if any)</label><input type="text" name="prevSchool"></div>
+          </div>
+
+          <div class="form-divider">Parent / Guardian</div>
+          <div class="form-row">
+            <div class="field"><label>Father's / Guardian's Name</label><input type="text" name="guardianName" required></div>
+            <div class="field"><label>Mobile Number</label><input type="tel" name="mobile" required placeholder="03xx-xxxxxxx"></div>
+          </div>
+          <div class="form-row single">
+            <div class="field"><label>Complete Residential Address</label><input type="text" name="address"></div>
+          </div>
+
+          <div class="form-divider">Additional</div>
+          <div class="form-row single">
+            <div class="field"><label>Message / Question (optional)</label><textarea name="message" rows="3"></textarea></div>
+          </div>
+
+          <label class="consent"><input type="checkbox" required><span>I confirm that the information provided is accurate.</span></label>
+          <button type="submit" class="btn btn-navy" style="width:100%;justify-content:center;" data-en="Submit Admission Inquiry" data-ur="داخلہ استفسار جمع کروائیں">Submit Admission Inquiry</button>
+          <div id="admitMsg" class="ok"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FACILITIES -->
+  <section id="facilities" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker" data-en="CAMPUS &amp; FACILITIES" data-ur="کیمپس اور سہولیات">CAMPUS &amp; FACILITIES</span>
+        <h2 data-en="School Facilities" data-ur="سکول کی سہولیات">School Facilities</h2>
+        <p class="lede">Facilities shown below are illustrative categories — to be confirmed by school administration.</p>
+        <div class="stock-note">Photos in this section are free-to-use stock images for illustration only — not actual photographs of the school campus. Replace them with real campus photography when available.</div>
+      </div>
+      <div class="facility-grid">
+        <div class="facility-card"><div class="facility-img"><img src="https://images.pexels.com/photos/5905569/pexels-photo-5905569.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Representative classroom — illustrative stock photo" loading="lazy"></div><div class="facility-body"><h3>Classrooms</h3><p>Learning spaces suited to each age group. [To be confirmed]</p></div></div>
+        <div class="facility-card"><div class="facility-img"><img src="https://images.pexels.com/photos/10638069/pexels-photo-10638069.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Representative computer lab — illustrative stock photo" loading="lazy"></div><div class="facility-body"><h3>Computer / IT Lab</h3><p>Digital learning facility. [To be confirmed]</p></div></div>
+        <div class="facility-card"><div class="facility-img"><img src="https://images.pexels.com/photos/6334916/pexels-photo-6334916.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Representative library interior — illustrative stock photo" loading="lazy"></div><div class="facility-body"><h3>Library</h3><p>Reading and reference resources. [To be confirmed]</p></div></div>
+        <div class="facility-card"><div class="facility-img"><img src="https://images.pexels.com/photos/18165121/pexels-photo-18165121/free-photo-of-academic-dormitory-building.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Representative campus grounds — illustrative stock photo" loading="lazy"></div><div class="facility-body"><h3>Playground / Activity Area</h3><p>Space for sports and outdoor activity. [To be confirmed]</p></div></div>
+        <div class="facility-card"><div class="facility-img"><img src="https://images.pexels.com/photos/5147366/pexels-photo-5147366.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Representative school building — illustrative stock photo" loading="lazy"></div><div class="facility-body"><h3>Assembly Area</h3><p>Daily assembly and school gatherings. [To be confirmed]</p></div></div>
+        <div class="facility-card"><div class="facility-img">Photo pending</div><div class="facility-body"><h3>Washrooms &amp; Drinking Water</h3><p>Clean facilities maintained for students. [To be confirmed]</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STUDENT LIFE -->
+   
+  <section id="student">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker" data-en="STUDENT LIFE" data-ur="طلبہ کی زندگی">STUDENT LIFE</span>
+        <h2 data-en="Beyond the Classroom" data-ur="کلاس روم سے باہر">Beyond the Classroom</h2>
+        <p class="lede">Student activities may include the following — actual activities are confirmed once conducted and documented by the school.</p>
+      </div>
+      <div class="pill-row">
+        <div class="pill">Sports</div><div class="pill">Art &amp; Creativity</div><div class="pill">Debates &amp; Public Speaking</div>
+        <div class="pill">Quizzes</div><div class="pill">Science Activities</div><div class="pill">Computer Activities</div>
+        <div class="pill">National Days</div><div class="pill">Cultural Activities</div><div class="pill">Competitions</div>
+        <div class="pill">Educational Visits</div><div class="pill">Community Activities</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS / NOTICE BOARD -->
+  <section id="news" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker" data-en="NOTICE BOARD" data-ur="نوٹس بورڈ">NOTICE BOARD</span>
+        <h2 data-en="News &amp; Announcements" data-ur="خبریں اور اعلانات">News &amp; Announcements</h2>
+        <p class="lede">Latest announcements from Millat E Islamia School System.</p>
+      </div>
+      <div class="notice-list">
+        <div class="notice-row">
+          <div class="notice-date"><div class="d">Mar</div><div class="m">2027</div></div>
+          <div><span class="notice-tag">Admissions</span><h4>Admissions for 2027–28 Session Start in March</h4><p style="font-size:13px;color:var(--ink-soft);">Admissions begin in March 2027, from Playgroup to Matric. For admission details, contact the school office Monday to Saturday, 8:00 am to 12:00 pm, or message us on WhatsApp.</p></div>
+          
+        </div>
+        
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="gallery">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker" data-en="GALLERY" data-ur="گیلری">GALLERY</span>
+        <h2 data-en="Campus &amp; Student Life in Pictures" data-ur="کیمپس اور طلبہ کی زندگی تصاویر میں">Campus &amp; Student Life in Pictures</h2>
+        <p class="lede">Moments from school life at Millat E Islamia School System.</p>
+      </div>
+      <div class="gal-grid">
+        <div class="gal-cell"><img src="images/assembly.jpg" alt="Morning assembly" loading="lazy"><span>Assembly</span></div>
+<div class="gal-cell"><img src="images/classroom.jpg" alt="Students in classroom" loading="lazy"><span>Classrooms</span></div>
+<div class="gal-cell"><img src="images/welcome.jpg" alt="Student welcoming visitors" loading="lazy"><span>Students</span></div>
+<div class="gal-cell"><img src="images/prize-day.jpg" alt="Prize Day performance" loading="lazy"><span>Events</span></div>
+<div class="gal-cell"><img src="images/prize-awards.jpg" alt="Prize Day awards" loading="lazy"><span>Prize Day</span></div>
+<div class="gal-cell"><img src="images/achievements.jpg" alt="Students with trophies" loading="lazy"><span>Achievements</span></div>
+<div class="gal-cell"><img src="images/activity.jpg" alt="Student activity" loading="lazy"><span>Activities</span></div>
+<div class="gal-cell"><img src="images/school.jpg" alt="School building" loading="lazy"><span>Campus</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="cta">
+    <div class="wrap cta-inner">
+      <div>
+        <h2 data-en="Give Your Child a Strong Start" data-ur="اپنے بچے کو مضبوط آغاز دیں">Give Your Child a Strong Start</h2>
+        <p data-en="Explore admissions at Millat E Islamia School System and take the next step in your child's educational journey." data-ur="ملت اسلامیہ سکول سسٹم میں داخلے کے بارے میں جانیں اور اپنے بچے کے تعلیمی سفر میں اگلا قدم اٹھائیں۔">Explore admissions at Millat E Islamia School System and take the next step in your child's educational journey.</p>
+      </div>
+      <div class="cta-btns">
+        <a href="#admissions" class="btn btn-gold" data-en="Apply for Admission" data-ur="داخلے کے لیے درخواست دیں">Apply for Admission</a>
+        <a href="#contact" class="btn btn-outline" data-en="Contact School" data-ur="سکول سے رابطہ کریں">Contact School</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="wrap contact-grid">
+      <div>
+        <span class="kicker" data-en="GET IN TOUCH" data-ur="رابطہ کریں">GET IN TOUCH</span>
+        <h2 data-en="Contact Us" data-ur="ہم سے رابطہ کریں">Contact Us</h2>
+        <div class="contact-info-list">
+          <div class="ci-item"><div class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 1118 0z"/><circle cx="12" cy="10" r="3"/></svg></div><div><div class="t">Address</div><div class="v">Millat E Islamia School System, Tahlianwala, Jhelum, Punjab, Pakistan</div></div></div>
+          <div class="ci-item"><div class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3 19.5 19.5 0 01-6-6 19.8 19.8 0 01-3-8.7A2 2 0 014.1 2h3a2 2 0 012 1.7c.1 1 .3 2 .6 2.9a2 2 0 01-.5 2.1L8 10a16 16 0 006 6l1.3-1.3a2 2 0 012.1-.5c.9.3 1.9.5 2.9.6a2 2 0 011.7 2z"/></svg></div><div><div class="t">Phone</div><div class="v">0370-0581296</div></div></div>
+          <div class="ci-item"><div class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></div><div><div class="t">Office Hours</div><div class="v">Monday to Saturday, 8:00 am to 12:00 pm</div></div></div>
+        </div>
+        <div style="display:flex;gap:12px;margin-top:26px;flex-wrap:wrap;">
+          
+          <a href="https://wa.me/923700581296?text=Assalam-o-Alaikum%2C%20I%20would%20like%20to%20get%20information%20about%20admission%20at%20Millat%20E%20Islamia%20School%20System." target="_blank" rel="noopener" class="btn btn-wa">WhatsApp</a>
+          <a href="mailto:misschoolsystem@gmail.com" id="emailBtn" class="btn btn-mail">Email</a>
+        </div>
+        <div class="map-box"><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3347.4818809619724!2d73.74651287745559!3d32.96468615015629!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x391f96ccb28ac069%3A0xca1eb624833951d9!2sMillat%20Islamia%20Secondary%20School!5e0!3m2!1sen!2s!4v1793291706910!5m2!1sen!2s" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+      </div>
+
+      <form class="card-form" id="contactForm">
+        <h3 style="font-size:18px;margin-bottom:16px;" data-en="Send an Inquiry" data-ur="پیغام بھیجیں">Send an Inquiry</h3>
+        <div class="form-row">
+          <div class="field"><label>Name</label><input type="text" required></div>
+          <div class="field"><label>Phone</label><input type="tel" required></div>
+        </div>
+        <div class="form-row single"><div class="field"><label>Email (optional)</label><input type="email"></div></div>
+        <div class="form-row single"><div class="field"><label>Subject</label><input type="text"></div></div>
+        <div class="form-row single"><div class="field"><label>Message</label><textarea rows="4" required></textarea></div></div>
+        <button type="submit" class="btn btn-navy" style="width:100%;justify-content:center;">Send Message</button>
+        <div id="contactMsg" class="ok"></div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="name">MILLAT E ISLAMIA SCHOOL SYSTEM</div>
+        <p>Tahlianwala, Jhelum, Punjab, Pakistan. Quality education from Playgroup to Matric.</p>
+        <div class="foot-social">
+          <a href="https://www.facebook.com/share/1HAcd3ZVeb/" target="_blank" rel="noopener" aria-label="Facebook">f</a><a href="https://www.instagram.com/millat_e_islamia_school" target="_blank" rel="noopener" aria-label="Instagram">ig</a>
+          <a href="https://wa.me/923700581296" aria-label="WhatsApp">wa</a>
+        </div>
+      </div>
+      <div><h5>Quick Links</h5><ul><li><a href="#about">About</a></li><li><a href="#academics">Academics</a></li><li><a href="#admissions">Admissions</a></li><li><a href="#news">News</a></li><li><a href="#gallery">Gallery</a></li><li><a href="#contact">Contact</a></li></ul></div>
+      <div><h5>Important Links</h5><ul><li><a href="#admissions">Admission</a></li><li><a href="#news">Notice Board</a></li><li><a href="https://wa.me/923700581296" target="_blank" rel="noopener">WhatsApp Us</a></li></ul></div>
+      <div><h5>Contact</h5><ul><li>Tahlianwala, Jhelum</li><li>0370-0581296</li><li><a href="#contact">Send an inquiry</a></li></ul></div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span id="yr"></span> Millat E Islamia School System. All Rights Reserved.</span>
+      <span><a href="#">Privacy Policy</a></span>
+    </div>
+    <div style="font-size:11px;color:#5f7590;margin-top:14px;">Stock photography used for illustration is sourced from Pexels (free-to-use licence) and does not depict the actual school. Replace with real campus photography when available.</div>
+  </div>
+</footer>
+
+<div id="floaters">
+  <a class="float-btn fb" href="https://www.facebook.com/share/1HAcd3ZVeb/" target="_blank" rel="noopener" aria-label="Facebook"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+ <a class="float-btn insta" href="https://www.instagram.com/millat_e_islamia_school" target="_blank" rel="noopener" aria-label="Instagram"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+  <a class="float-btn wa" href="https://wa.me/923700581296?text=Assalam-o-Alaikum%2C%20I%20would%20like%20to%20get%20information%20about%20admission%20at%20Millat%20E%20Islamia%20School%20System." target="_blank" rel="noopener" aria-label="WhatsApp"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.2-1.7-.9-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-1 1.1-.2.2-.3.2-.6.1-.3-.2-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.1.2-.3.3-.4.1-.2 0-.4 0-.5C10 9 9.4 7.6 9.1 7c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3 4.8 4.3.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.5-.1 1.7-.7 1.9-1.3.2-.7.2-1.2.2-1.3-.1-.1-.3-.2-.6-.3z"/><path d="M12 2C6.5 2 2 6.5 2 12c0 1.9.5 3.7 1.5 5.3L2 22l4.8-1.5C8.3 21.5 10.1 22 12 22c5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18c-1.7 0-3.4-.5-4.8-1.3l-.3-.2-3.1 1 1-3-.2-.3C3.5 15 3 13.5 3 12c0-5 4-9 9-9s9 4 9 9-4 9-9 9z"/></svg></a>
+</div>
+
+<div id="lightbox" aria-hidden="true">
+  <button id="lb-close" aria-label="Close">&times;</button>
+  <button id="lb-prev" aria-label="Previous">&#8249;</button>
+  <img id="lb-img" src="" alt="">
+  <button id="lb-next" aria-label="Next">&#8250;</button>
+</div>
+<script>
+  document.getElementById('yr').textContent = new Date().getFullYear();
+var emailBtn = document.getElementById('emailBtn');
+var isMobile = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
+if (emailBtn && !isMobile) {
+  emailBtn.href = 'https://mail.google.com/mail/?view=cm&fs=1&to=misschoolsystem@gmail.com&su=Admission%20Inquiry';
+  emailBtn.target = '_blank';
+  emailBtn.rel = 'noopener';
+}
+  // mobile menu
+  const burger = document.getElementById('burger');
+  const panel = document.getElementById('mobile-panel');
+  burger.addEventListener('click', () => {
+    panel.style.display = panel.style.display === 'flex' ? 'none' : 'flex';
+  });
+  panel.querySelectorAll('a').forEach(a => a.addEventListener('click', () => panel.style.display = 'none'));
+
+  // language toggle
+  const toggle = document.getElementById('langToggle');
+  toggle.addEventListener('click', (e) => {
+    const target = e.target.closest('span');
+    if (!target) return;
+    const lang = target.dataset.lang;
+    toggle.querySelectorAll('span').forEach(s => s.classList.toggle('active', s === target));
+    const html = document.getElementById('htmlRoot');
+    if (lang === 'ur') {
+      html.setAttribute('dir', 'rtl');
+      html.setAttribute('lang', 'ur');
+    } else {
+      html.setAttribute('dir', 'ltr');
+      html.setAttribute('lang', 'en');
+    }
+    document.querySelectorAll('[data-en]').forEach(el => {
+      el.textContent = lang === 'ur' ? el.dataset.ur : el.dataset.en;
+    });
+  });
+
+  // admission form -> WhatsApp
+    document.getElementById('admitForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    const form = this;
+    const f = new FormData(form);
+    f.append('_subject', 'New Admission Inquiry - Millat E Islamia School System');
+    const lines = [
+      "New Admission Inquiry:",
+      "Student: " + (f.get('studentName')||''),
+      "DOB: " + (f.get('dob')||''),
+      "Class Applying For: " + (f.get('classFor')||''),
+      "Previous School: " + (f.get('prevSchool')||''),
+      "Guardian: " + (f.get('guardianName')||''),
+      "Mobile: " + (f.get('mobile')||''),
+      "Address: " + (f.get('address')||''),
+      "Message: " + (f.get('message')||'')
+    ];
+    const waUrl = 'https://wa.me/923700581296?text=' + encodeURIComponent(lines.join("\n"));
+    const box = document.getElementById('admitMsg');
+    const btn = form.querySelector('button[type="submit"]');
+    btn.disabled = true;
+    window.open(waUrl, '_blank', 'noopener,noreferrer');
+    fetch('https://formspree.io/f/xgaapagd', {
+      method: 'POST',
+      body: f,
+      headers: { 'Accept': 'application/json' }
+    }).then(function(res){
+      box.className = 'ok show';
+      box.textContent = res.ok
+        ? 'Thank you — your inquiry has been received. You can also send it on WhatsApp.'
+        : 'Opening WhatsApp to send your inquiry to the school office...';
+    }).catch(function(){
+      box.className = 'ok show';
+      box.textContent = 'Opening WhatsApp to send your inquiry to the school office...';
+    }).finally(function(){
+      form.reset();
+      btn.disabled = false;
+    });
+  });
+
+   document.getElementById('contactForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    const v = this.querySelectorAll('input, textarea');
+    const lines = [
+      "New Inquiry from Website:",
+      "Name: " + (v[0].value || ''),
+      "Phone: " + (v[1].value || ''),
+      "Email: " + (v[2].value || ''),
+      "Subject: " + (v[3].value || ''),
+      "Message: " + (v[4].value || '')
+    ];
+    const box = document.getElementById('contactMsg');
+    box.className = 'ok show';
+    box.textContent = 'Thank you — opening WhatsApp to send your message to the school office...';
+    window.open('https://wa.me/923700581296?text=' + encodeURIComponent(lines.join("\n")), '_blank', 'noopener,noreferrer');
+    this.reset();
+  });
+  // gallery lightbox
+(function(){
+  var cells = Array.prototype.slice.call(document.querySelectorAll('.gal-cell:not(.empty)'));
+  var box = document.getElementById('lightbox');
+  var big = document.getElementById('lb-img');
+  var idx = 0;
+  function show(i){
+    idx = (i + cells.length) % cells.length;
+    var im = cells[idx].querySelector('img');
+    big.src = im.src;
+    big.alt = im.alt;
+    box.classList.add('open');
+  }
+  function hide(){ box.classList.remove('open'); }
+  cells.forEach(function(c, i){ c.addEventListener('click', function(){ show(i); }); });
+  document.getElementById('lb-close').addEventListener('click', hide);
+  document.getElementById('lb-prev').addEventListener('click', function(e){ e.stopPropagation(); show(idx - 1); });
+  document.getElementById('lb-next').addEventListener('click', function(e){ e.stopPropagation(); show(idx + 1); });
+  box.addEventListener('click', function(e){ if (e.target === box) hide(); });
+  document.addEventListener('keydown', function(e){
+    if (!box.classList.contains('open')) return;
+    if (e.key === 'Escape') hide();
+    if (e.key === 'ArrowLeft') show(idx - 1);
+    if (e.key === 'ArrowRight') show(idx + 1);
+  });
+})();
+(function(){
+  var pages={
+    home:['hero','quickinfo'],
+    about:['about','why','principal','student','cta'],
+    academics:['academics'],
+    admissions:['admissions'],
+    facilities:['facilities'],
+    news:['news'],
+    gallery:['gallery'],
+    contact:['contact']
+  };
+  var owner={};
+  Object.keys(pages).forEach(function(p){pages[p].forEach(function(id){owner[id]=p;});});
+  var secs=document.querySelectorAll('main > section');
+  document.body.classList.add('paged');
+  function show(id){
+    var page=owner[id]||'home';
+    secs.forEach(function(s){ s.classList.toggle('active', pages[page].indexOf(s.id)>-1); });
+    window.scrollTo(0,0);
+  }
+  function route(){ show((location.hash||'#home').slice(1)); }
+  document.addEventListener('click',function(e){
+    var a=e.target.closest('a[href^="#"]');
+    if(!a) return;
+    var id=a.getAttribute('href').slice(1);
+    if(id===''){ e.preventDefault(); return; }
+    if(id==='top'||id==='home'){ e.preventDefault(); history.pushState(null,'','#home'); show('home'); return; }
+    if(owner[id]){ e.preventDefault(); history.pushState(null,'','#'+id); show(id); }
+  });
+  window.addEventListener('popstate',route);
+  route();
+})();
+</script>
+</body>
+</html>

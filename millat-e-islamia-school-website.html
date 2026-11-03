@@ -747,6 +747,42 @@ body.paged main > section.active{display:block;}
       </form>
     </div>
   </section>
+    <section id="privacy">
+    <div class="wrap" style="max-width:820px;">
+      <span class="kicker">PRIVACY</span>
+      <h2>Privacy Policy</h2>
+      <p style="margin-top:12px;">Last updated: October 2026</p>
+      <p style="margin-top:12px;">Millat E Islamia School System respects your privacy. This page explains what information our website collects and how we use it.</p>
+
+      <h3 style="margin-top:24px;">1. Information we collect</h3>
+      <p style="margin-top:8px;">We collect information only when you submit a form on this website:</p>
+      <ul style="margin:8px 0 0 20px;">
+        <li>Admission Inquiry form: student's name, date of birth, class applying for, previous school, parent or guardian's name, mobile number, address and any message.</li>
+        <li>Contact form: your name, phone number, email (optional), subject and message.</li>
+      </ul>
+
+      <h3 style="margin-top:24px;">2. How we use it</h3>
+      <p style="margin-top:8px;">We use this information only to reply to your inquiry, contact you about admission and manage the admission process. We do not sell or rent your information.</p>
+
+      <h3 style="margin-top:24px;">3. Who receives it</h3>
+      <p style="margin-top:8px;">Form submissions are sent to the school office by email through Formspree, a third-party form service. When you choose to send a message on WhatsApp, it is sent through WhatsApp. These services have their own privacy policies.</p>
+
+      <h3 style="margin-top:24px;">4. Other services on this website</h3>
+      <p style="margin-top:8px;">This website does not run analytics or advertising scripts. It does load Google Fonts and an embedded Google Map, so Google may receive your IP address and browser details when those load. Links to Facebook, Instagram and WhatsApp take you to those services, which have their own policies.</p>
+
+      <h3 style="margin-top:24px;">5. Children's information</h3>
+      <p style="margin-top:8px;">Information about a student should be submitted by a parent or guardian only.</p>
+
+      <h3 style="margin-top:24px;">6. Keeping and deleting your information</h3>
+      <p style="margin-top:8px;">We keep inquiry information only as long as needed for admission and communication. You may ask us to correct or delete your information by contacting us.</p>
+
+      <h3 style="margin-top:24px;">7. Contact us</h3>
+      <p style="margin-top:8px;">Phone: 0370-0581296<br>Email: misschoolsystem@gmail.com<br>Address: Tahlianwala, Jhelum, Punjab</p>
+
+      <h3 style="margin-top:24px;">8. Changes</h3>
+      <p style="margin-top:8px;">We may update this page from time to time. The date at the top shows when it was last changed.</p>
+    </div>
+  </section>
 </main>
 
 <footer>
@@ -766,9 +802,9 @@ body.paged main > section.active{display:block;}
     </div>
     <div class="foot-bottom">
       <span>© <span id="yr"></span> Millat E Islamia School System. All Rights Reserved.</span>
-      <span><a href="#">Privacy Policy</a></span>
+      <span><a href="#privacy">Privacy Policy</a></span>
     </div>
-    <div style="font-size:11px;color:#5f7590;margin-top:14px;">Stock photography used for illustration is sourced from Pexels (free-to-use licence) and does not depict the actual school. Replace with real campus photography when available.</div>
+    
   </div>
 </footer>
 
@@ -861,9 +897,17 @@ if (emailBtn && !isMobile) {
     });
   });
 
-   document.getElementById('contactForm').addEventListener('submit', function(e){
+     document.getElementById('contactForm').addEventListener('submit', function(e){
     e.preventDefault();
-    const v = this.querySelectorAll('input, textarea');
+    const form = this;
+    const v = form.querySelectorAll('input, textarea');
+    const data = new FormData();
+    data.append('name', v[0].value);
+    data.append('phone', v[1].value);
+    data.append('email', v[2].value);
+    data.append('subject', v[3].value);
+    data.append('message', v[4].value);
+    data.append('_subject', 'New Contact Inquiry - Millat E Islamia School System');
     const lines = [
       "New Inquiry from Website:",
       "Name: " + (v[0].value || ''),
@@ -872,11 +916,27 @@ if (emailBtn && !isMobile) {
       "Subject: " + (v[3].value || ''),
       "Message: " + (v[4].value || '')
     ];
+    const waUrl = 'https://wa.me/923700581296?text=' + encodeURIComponent(lines.join("\n"));
     const box = document.getElementById('contactMsg');
-    box.className = 'ok show';
-    box.textContent = 'Thank you — opening WhatsApp to send your message to the school office...';
-    window.open('https://wa.me/923700581296?text=' + encodeURIComponent(lines.join("\n")), '_blank', 'noopener,noreferrer');
-    this.reset();
+    const btn = form.querySelector('button[type="submit"]');
+    btn.disabled = true;
+    window.open(waUrl, '_blank', 'noopener,noreferrer');
+    fetch('https://formspree.io/f/xeaapkbb', {
+      method: 'POST',
+      body: data,
+      headers: { 'Accept': 'application/json' }
+    }).then(function(res){
+      box.className = 'ok show';
+      box.textContent = res.ok
+        ? 'Thank you — your message has been received. You can also send it on WhatsApp.'
+        : 'Opening WhatsApp to send your message to the school office...';
+    }).catch(function(){
+      box.className = 'ok show';
+      box.textContent = 'Opening WhatsApp to send your message to the school office...';
+    }).finally(function(){
+      form.reset();
+      btn.disabled = false;
+    });
   });
   // gallery lightbox
 (function(){
@@ -913,7 +973,7 @@ if (emailBtn && !isMobile) {
     facilities:['facilities'],
     news:['news'],
     gallery:['gallery'],
-    contact:['contact']
+    contact:['contact'],privacy:['privacy']
   };
   var owner={};
   Object.keys(pages).forEach(function(p){pages[p].forEach(function(id){owner[id]=p;});});

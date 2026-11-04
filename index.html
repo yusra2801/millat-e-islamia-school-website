@@ -348,6 +348,13 @@ body.paged main > section.active{display:block;}
   #floaters{right:12px;bottom:12px;gap:10px;}
   .float-btn{width:46px;height:46px;}
 }
+@media (max-width:640px){
+  .why-grid{grid-template-columns:1fr;}
+  .levels{grid-template-columns:1fr;}
+  .why-cell, .level-card{min-width:0;overflow-wrap:anywhere;}
+  #floaters{right:12px;bottom:12px;}
+  #floaters .float-btn{width:42px;height:42px;}
+}
 </style>
 </head>
 <body>

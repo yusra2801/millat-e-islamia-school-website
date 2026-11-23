@@ -365,6 +365,11 @@ body.paged main > section.active{display:block;}
   #topbar .tb-links{width:100%;justify-content:center;align-items:center;gap:22px;}
   #topbar .tb-links a{font-family:Inter,Arial,sans-serif;font-size:12.5px;line-height:1.4;white-space:nowrap;display:inline-flex;align-items:center;}
 }
+#heroSlider img.slide{opacity:0;transition:opacity 1s ease;}
+#heroSlider img.slide.active{opacity:1;}
+#heroDots{position:absolute;left:0;right:0;bottom:12px;display:flex;justify-content:center;gap:8px;z-index:3;}
+#heroDots button{width:11px;height:11px;border-radius:50%;border:0;padding:0;background:rgba(255,255,255,.55);cursor:pointer;}
+#heroDots button.active{background:#fff;transform:scale(1.25);}
 </style>
 </head>
 <body>
@@ -427,10 +432,14 @@ body.paged main > section.active{display:block;}
           <a href="#about" class="btn btn-outline" data-en="Explore Our School" data-ur="ہمارا سکول دیکھیں">Explore Our School</a>
         </div>
       </div>
-      <div class="hero-photo">
-       <img src="hero.jpg" alt="Millat E Islamia School System building">
-        
-      </div>
+      <div class="hero-photo" id="heroSlider">
+  <img class="slide active" src="hero.jpg" alt="School courtyard with stage and mural">
+  <img class="slide" src="images/school.jpg" alt="School building" loading="lazy">
+  <img class="slide" src="images/activity.jpg" alt="Students with activity posters" loading="lazy" style="object-position:center 40%">
+  <img class="slide" src="images/assembly.jpg" alt="Morning assembly" loading="lazy" style="object-position:center 55%">
+  <img class="slide" src="images/classroom.jpg" alt="Students in classroom" loading="lazy" style="object-position:center 35%">
+  <div id="heroDots"></div>
+</div>
     </div>
   </section>
 
@@ -1008,6 +1017,35 @@ if (emailBtn && !isMobile) {
   });
   window.addEventListener('popstate',route);
   route();
+})();
+// hero slideshow
+(function(){
+  var box = document.getElementById('heroSlider');
+  if (!box) return;
+  var slides = box.querySelectorAll('img.slide');
+  var dotsBox = document.getElementById('heroDots');
+  var i = 0, timer = null;
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  slides.forEach(function(s, n){
+    var b = document.createElement('button');
+    b.type = 'button';
+    b.setAttribute('aria-label', 'Show photo ' + (n + 1));
+    b.addEventListener('click', function(){ go(n); restart(); });
+    dotsBox.appendChild(b);
+  });
+  var dots = dotsBox.querySelectorAll('button');
+  function go(n){
+    slides[i].classList.remove('active'); dots[i].classList.remove('active');
+    i = (n + slides.length) % slides.length;
+    slides[i].classList.add('active'); dots[i].classList.add('active');
+  }
+  function start(){ if (!reduce) timer = setInterval(function(){ go(i + 1); }, 5000); }
+  function stop(){ clearInterval(timer); }
+  function restart(){ stop(); start(); }
+  box.addEventListener('mouseenter', stop);
+  box.addEventListener('mouseleave', start);
+  dots[0].classList.add('active');
+  start();
 })();
 </script>
 </body>
